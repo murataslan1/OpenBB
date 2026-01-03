@@ -41,7 +41,7 @@ class MyTestCase(unittest.TestCase):
 
             news = (p | 'Start News' >> beam.Create([ticker])
                        | 'Run News' >> beam.ParDo(AsyncProcess(credentials, news_fetcher))
-                       | 'Print nes' >> debug_sink)
+                       | 'Print news' >> debug_sink)
 
 
 if __name__ == '__main__':
